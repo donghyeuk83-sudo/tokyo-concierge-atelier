@@ -26,6 +26,18 @@
       "height": 510
     },
     {
+      "venueId": "a40",
+      "file": "assets/manual-photos/a40.webp",
+      "sourceType": "owner",
+      "credit": "Photo provided by site owner (Shinkansen E5, reference image for Sunrise Tours Japan)",
+      "rightsBasis": "2026-12-08 사이트 운영자가 Sunrise Tours Japan 카드에 이 사진 사용을 승인함",
+      "isActualVenue": false,
+      "alt": "Sunrise Tours Japan",
+      "addedOn": "2026-12-08",
+      "width": 1280,
+      "height": 852
+    },
+    {
       "venueId": "r01",
       "file": "assets/manual-photos/r01.webp",
       "sourceType": "owner",
