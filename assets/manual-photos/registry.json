@@ -60,6 +60,18 @@
       "addedOn": "2026-12-08",
       "width": 1080,
       "height": 720
+    },
+    {
+      "venueId": "r51",
+      "file": "assets/manual-photos/r51.webp",
+      "sourceType": "owner",
+      "credit": "SUIGIAN (photo provided by site owner)",
+      "rightsBasis": "2026-12-08 사이트 운영자가 SUIGIAN 사진 사용을 승인함",
+      "isActualVenue": true,
+      "alt": "SUIGIAN",
+      "addedOn": "2026-12-08",
+      "width": 1100,
+      "height": 1100
     }
   ]
 }
