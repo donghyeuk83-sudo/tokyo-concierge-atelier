@@ -48,6 +48,18 @@
       "addedOn": "2026-11-02",
       "width": 640,
       "height": 548
+    },
+    {
+      "venueId": "r49",
+      "file": "assets/manual-photos/r49.webp",
+      "sourceType": "owner",
+      "credit": "BENITSUYA Grand Hammer (photo provided by site owner)",
+      "rightsBasis": "2026-12-08 사이트 운영자가 BENITSUYA 사진 사용을 승인함",
+      "isActualVenue": true,
+      "alt": "BENITSUYA Grand Hammer",
+      "addedOn": "2026-12-08",
+      "width": 1080,
+      "height": 720
     }
   ]
 }
