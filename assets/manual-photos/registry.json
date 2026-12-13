@@ -182,6 +182,54 @@
       "height": 852
     },
     {
+      "venueId": "r03",
+      "file": "assets/manual-photos/r03.webp",
+      "sourceType": "owner",
+      "credit": "Tempura Miyashiro (photo provided by site owner)",
+      "rightsBasis": "2026-12-13 사이트 운영자가 Tempura Miyashiro 사진 사용을 승인하고 등록을 지시함",
+      "isActualVenue": true,
+      "alt": "Tempura Miyashiro",
+      "addedOn": "2026-12-13",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "venueId": "r04",
+      "file": "assets/manual-photos/r04.webp",
+      "sourceType": "owner",
+      "credit": "Ten-Masa (photo provided by site owner)",
+      "rightsBasis": "2026-12-13 사이트 운영자가 Ten-Masa 사진 사용을 승인하고 등록을 지시함",
+      "isActualVenue": true,
+      "alt": "Ten-Masa",
+      "addedOn": "2026-12-13",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "venueId": "r05",
+      "file": "assets/manual-photos/r05.webp",
+      "sourceType": "owner",
+      "credit": "Tempura Kusunoki (photo provided by site owner)",
+      "rightsBasis": "2026-12-13 사이트 운영자가 Tempura Kusunoki 사진 사용을 승인하고 등록을 지시함",
+      "isActualVenue": true,
+      "alt": "Tempura Kusunoki",
+      "addedOn": "2026-12-13",
+      "width": 640,
+      "height": 640
+    },
+    {
+      "venueId": "r06",
+      "file": "assets/manual-photos/r06.webp",
+      "sourceType": "owner",
+      "credit": "Seirinkan (photo provided by site owner)",
+      "rightsBasis": "2026-12-13 사이트 운영자가 Seirinkan 사진 사용을 승인하고 등록을 지시함",
+      "isActualVenue": true,
+      "alt": "Seirinkan",
+      "addedOn": "2026-12-13",
+      "width": 640,
+      "height": 480
+    },
+    {
       "venueId": "r45",
       "file": "assets/manual-photos/r45.webp",
       "sourceType": "owner",
