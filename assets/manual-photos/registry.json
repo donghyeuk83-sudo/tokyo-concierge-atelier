@@ -326,6 +326,18 @@
       "height": 324
     },
     {
+      "venueId": "r60",
+      "file": "assets/manual-photos/r60.webp",
+      "sourceType": "owner",
+      "credit": "Nishiazabu Taku (photo provided by site owner)",
+      "rightsBasis": "2026-12-13 사이트 운영자가 Nishiazabu Taku 사진 사용을 승인하고 등록을 지시함",
+      "isActualVenue": true,
+      "alt": "Nishiazabu Taku",
+      "addedOn": "2026-12-13",
+      "width": 1280,
+      "height": 855
+    },
+    {
       "venueId": "r69",
       "file": "assets/manual-photos/r69.webp",
       "sourceType": "owner",
