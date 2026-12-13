@@ -38,6 +38,18 @@
       "height": 887
     },
     {
+      "venueId": "a29",
+      "file": "assets/manual-photos/a29.webp",
+      "sourceType": "owner",
+      "credit": "Ninja Trick House (photo provided by site owner)",
+      "rightsBasis": "2026-12-13 사이트 운영자가 Ninja Trick House 사진 사용을 승인하고 등록을 지시함",
+      "isActualVenue": true,
+      "alt": "Ninja Trick House",
+      "addedOn": "2026-12-13",
+      "width": 940,
+      "height": 480
+    },
+    {
       "venueId": "a30",
       "file": "assets/manual-photos/a30.webp",
       "sourceType": "owner",
@@ -74,6 +86,30 @@
       "height": 510
     },
     {
+      "venueId": "a37",
+      "file": "assets/manual-photos/a37.webp",
+      "sourceType": "owner",
+      "credit": "Wabunka Cultural Experiences (photo provided by site owner)",
+      "rightsBasis": "2026-12-13 사이트 운영자가 Wabunka Cultural Experiences 사진 사용을 승인하고 등록을 지시함",
+      "isActualVenue": true,
+      "alt": "Wabunka Cultural Experiences",
+      "addedOn": "2026-12-13",
+      "width": 869,
+      "height": 530
+    },
+    {
+      "venueId": "a39",
+      "file": "assets/manual-photos/a39.webp",
+      "sourceType": "owner",
+      "credit": "DENTÔ Experiences (photo provided by site owner)",
+      "rightsBasis": "2026-12-13 사이트 운영자가 DENTÔ Experiences 사진 사용을 승인하고 등록을 지시함",
+      "isActualVenue": true,
+      "alt": "DENTÔ Experiences",
+      "addedOn": "2026-12-13",
+      "width": 736,
+      "height": 908
+    },
+    {
       "venueId": "a40",
       "file": "assets/manual-photos/a40.webp",
       "sourceType": "owner",
@@ -86,6 +122,42 @@
       "height": 852
     },
     {
+      "venueId": "a48",
+      "file": "assets/manual-photos/a48.webp",
+      "sourceType": "owner",
+      "credit": "Shinjuku Gyoen National Garden (photo provided by site owner)",
+      "rightsBasis": "2026-12-13 사이트 운영자가 Shinjuku Gyoen National Garden 사진 사용을 승인하고 등록을 지시함",
+      "isActualVenue": true,
+      "alt": "Shinjuku Gyoen National Garden",
+      "addedOn": "2026-12-13",
+      "width": 1264,
+      "height": 640
+    },
+    {
+      "venueId": "a49",
+      "file": "assets/manual-photos/a49.webp",
+      "sourceType": "owner",
+      "credit": "Tsukiji Outer Market (photo provided by site owner)",
+      "rightsBasis": "2026-12-13 사이트 운영자가 Tsukiji Outer Market 사진 사용을 승인하고 등록을 지시함",
+      "isActualVenue": true,
+      "alt": "Tsukiji Outer Market",
+      "addedOn": "2026-12-13",
+      "width": 1000,
+      "height": 570
+    },
+    {
+      "venueId": "a50",
+      "file": "assets/manual-photos/a50.webp",
+      "sourceType": "owner",
+      "credit": "Toyosu Market (photo provided by site owner)",
+      "rightsBasis": "2026-12-13 사이트 운영자가 Toyosu Market 사진 사용을 승인하고 등록을 지시함",
+      "isActualVenue": true,
+      "alt": "Toyosu Market",
+      "addedOn": "2026-12-13",
+      "width": 1280,
+      "height": 806
+    },
+    {
       "venueId": "r01",
       "file": "assets/manual-photos/r01.webp",
       "sourceType": "owner",
@@ -96,6 +168,18 @@
       "addedOn": "2026-11-02",
       "width": 640,
       "height": 548
+    },
+    {
+      "venueId": "r02",
+      "file": "assets/manual-photos/r02.webp",
+      "sourceType": "owner",
+      "credit": "Sushi Takeuchi (photo provided by site owner)",
+      "rightsBasis": "2026-12-13 사이트 운영자가 Sushi Takeuchi 사진 사용을 승인하고 등록을 지시함",
+      "isActualVenue": true,
+      "alt": "Sushi Takeuchi",
+      "addedOn": "2026-12-13",
+      "width": 1280,
+      "height": 852
     },
     {
       "venueId": "r45",

@@ -75,7 +75,7 @@ function startLocalServer(){
   assert.notEqual(await aiFixtureArt.locator('svg').evaluate(el=>getComputedStyle(el).display),'none','SVG fallback appears on image failure');
   // Withdrawn AI tiles (wrong baked-in area text, watermarks, fictional signage, duplicates) never render;
   // those venues show their own labelled stock reference photo or the SVG.
-  for(const [cat,query,id,expect] of [['restaurant','Seirinkan','r06','stock'],['restaurant','Sushi Takeuchi','r02','stock'],['restaurant','Yoroniku','r11','stock'],['wellness','Shimizuyu','w05','svg']]){
+  for(const [cat,query,id,expect] of [['restaurant','Seirinkan','r06','stock'],['restaurant','Yoroniku','r11','stock'],['wellness','Shimizuyu','w05','svg']]){
    await page.locator('#tabs [data-cat="'+cat+'"]').click();
    await page.locator('#query').fill(query);
    await page.waitForFunction(id=>{const cards=document.querySelectorAll('#cards .card');return cards.length===1&&!!cards[0].querySelector('[data-detail="'+id+'"]')},id,{timeout:10000});
