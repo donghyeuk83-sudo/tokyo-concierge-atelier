@@ -338,6 +338,18 @@
       "height": 855
     },
     {
+      "venueId": "r63",
+      "file": "assets/manual-photos/r63.webp",
+      "sourceType": "owner",
+      "credit": "Hanachibou Yebisu Garden Place (photo provided by site owner)",
+      "rightsBasis": "2026-12-13 사이트 운영자가 Hanachibou Yebisu Garden Place 사진 사용을 승인하고 등록을 지시함",
+      "isActualVenue": true,
+      "alt": "Hanachibou Yebisu Garden Place",
+      "addedOn": "2026-12-13",
+      "width": 640,
+      "height": 360
+    },
+    {
       "venueId": "r69",
       "file": "assets/manual-photos/r69.webp",
       "sourceType": "owner",
