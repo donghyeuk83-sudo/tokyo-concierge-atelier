@@ -74,6 +74,18 @@
       "height": 335
     },
     {
+      "venueId": "r47",
+      "file": "assets/manual-photos/r47.webp",
+      "sourceType": "owner",
+      "credit": "Robataya Roppongi (photo provided by site owner)",
+      "rightsBasis": "2026-12-13 사이트 운영자가 Robataya Roppongi 사진 사용을 승인하고 등록을 지시함",
+      "isActualVenue": true,
+      "alt": "Robataya Roppongi",
+      "addedOn": "2026-12-13",
+      "width": 1280,
+      "height": 452
+    },
+    {
       "venueId": "r49",
       "file": "assets/manual-photos/r49.webp",
       "sourceType": "owner",
@@ -96,6 +108,42 @@
       "addedOn": "2026-12-08",
       "width": 1100,
       "height": 1100
+    },
+    {
+      "venueId": "r56",
+      "file": "assets/manual-photos/r56.webp",
+      "sourceType": "owner",
+      "credit": "Atelier Morimoto XEX (photo provided by site owner)",
+      "rightsBasis": "2026-12-13 사이트 운영자가 Atelier Morimoto XEX 사진 사용을 승인하고 등록을 지시함",
+      "isActualVenue": true,
+      "alt": "Atelier Morimoto XEX",
+      "addedOn": "2026-12-13",
+      "width": 520,
+      "height": 324
+    },
+    {
+      "venueId": "r69",
+      "file": "assets/manual-photos/r69.webp",
+      "sourceType": "owner",
+      "credit": "Roppongi Seryna Honten (photo provided by site owner)",
+      "rightsBasis": "2026-12-13 사이트 운영자가 Roppongi Seryna Honten 사진 사용을 승인하고 등록을 지시함",
+      "isActualVenue": true,
+      "alt": "Roppongi Seryna Honten",
+      "addedOn": "2026-12-13",
+      "width": 490,
+      "height": 360
+    },
+    {
+      "venueId": "r92",
+      "file": "assets/manual-photos/r92.webp",
+      "sourceType": "owner",
+      "credit": "Sougo (photo provided by site owner)",
+      "rightsBasis": "2026-12-13 사이트 운영자가 Sougo 사진 사용을 승인하고 등록을 지시함",
+      "isActualVenue": true,
+      "alt": "Sougo",
+      "addedOn": "2026-12-13",
+      "width": 640,
+      "height": 360
     }
   ]
 }
