@@ -86,6 +86,18 @@
       "height": 510
     },
     {
+      "venueId": "a34",
+      "file": "assets/manual-photos/a34.webp",
+      "sourceType": "owner",
+      "credit": "Sumo Live Restaurant Hirakuza Ginza (photo provided by site owner)",
+      "rightsBasis": "2026-12-13 사이트 운영자가 Sumo Live Restaurant Hirakuza Ginza 사진 사용을 승인하고 등록을 지시함",
+      "isActualVenue": true,
+      "alt": "Sumo Live Restaurant Hirakuza Ginza",
+      "addedOn": "2026-12-13",
+      "width": 1280,
+      "height": 960
+    },
+    {
       "venueId": "a37",
       "file": "assets/manual-photos/a37.webp",
       "sourceType": "owner",
@@ -96,6 +108,18 @@
       "addedOn": "2026-12-13",
       "width": 869,
       "height": 530
+    },
+    {
+      "venueId": "a38",
+      "file": "assets/manual-photos/a38.webp",
+      "sourceType": "owner",
+      "credit": "Deeper Japan Experiences (photo provided by site owner)",
+      "rightsBasis": "2026-12-13 사이트 운영자가 Deeper Japan Experiences 사진 사용을 승인하고 등록을 지시함",
+      "isActualVenue": true,
+      "alt": "Deeper Japan Experiences",
+      "addedOn": "2026-12-13",
+      "width": 1280,
+      "height": 854
     },
     {
       "venueId": "a39",
@@ -264,6 +288,18 @@
       "addedOn": "2026-12-08",
       "width": 1080,
       "height": 720
+    },
+    {
+      "venueId": "r50",
+      "file": "assets/manual-photos/r50.webp",
+      "sourceType": "owner",
+      "credit": "MoonFlower Sagaya Ginza (photo provided by site owner)",
+      "rightsBasis": "2026-12-13 사이트 운영자가 MoonFlower Sagaya Ginza 사진 사용을 승인하고 등록을 지시함",
+      "isActualVenue": true,
+      "alt": "MoonFlower Sagaya Ginza",
+      "addedOn": "2026-12-13",
+      "width": 900,
+      "height": 500
     },
     {
       "venueId": "r51",
