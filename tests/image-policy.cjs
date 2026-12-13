@@ -81,7 +81,7 @@ for(const bad of ['https://unsplash.com/s/photos/sushi','https://www.pexels.com/
 }
 
 // 6. Display gate: license confirmed AND (file+content verified OR dated owner approval).
-const probe=Object.assign({},S[VS.r02]);
+const probe=Object.assign({},S[VS.r11]);
 const off={fileVerified:false,contentVerified:false,ownerApproved:undefined};
 assert.equal(ctx.isDisplayableStock(Object.assign({},probe,off)),false,'Unchecked and unapproved stock is never displayed');
 assert.equal(ctx.isDisplayableStock(Object.assign({},probe,off,{fileVerified:true})),false,'File check alone is not enough');
@@ -95,7 +95,7 @@ for(const r of DATA){const rec=ctx.venueImageRecord(r);if(rec.sourceType==='svg'
  assert(!shownUrls.has(rec.imageUrl),'Same image shown for '+shownUrls.get(rec.imageUrl)+' and '+r.id);shownUrls.set(rec.imageUrl,r.id)}
 assert.equal(new Set(Object.values(VS)).size,Object.keys(VS).length,'Each venue maps to its own stock record');
 // Rendering: one labelled reference photo, hidden SVG fallback, credit + license, every language.
-const r02=DATA.find(r=>r.id==='r02');
+const r02=DATA.find(r=>r.id==='r11');
 for(const lang of ['en','ja','ko']){
  ctx.lang=lang;
  for(const id of Object.keys(VS).filter(id=>ids.includes(id)&&!ctx.MANUAL_VENUE_PHOTOS[id])){ // additions are rendered in venue-additions.cjs
@@ -115,13 +115,13 @@ for(const id of ['r16','r20'])for(const l of ['en','ja','ko'])assert(!/without f
 assert(/one Oshiage/.test(ctx.VERIFIED_SOURCES.r37.en)&&!/TWO/.test(ctx.VERIFIED_SOURCES.r37.en),'r37 note matches the official single-store listing');
 for(const k of ['unsplash-a48-garden','unsplash-a49-market'])assert(!/Shinjuku|Gyoen|Tsukiji|pavilion|pond/i.test(S[k].alt),'Unverified location is not asserted in alt text: '+k);
 ctx.lang='en';
-assert.equal(ctx.venueImageRecord(r02).sourceType,'stock','Sushi Takeuchi shows its stock reference photo');
+assert.equal(ctx.venueImageRecord(r02).sourceType,'stock','Yoroniku shows its stock reference photo');
 
 // 7. Registration guard never overwrites a working image and refuses unsafe records.
 const licensedId=Object.keys(L)[0];
-const base={venueId:'r02',sourceType:'stock',imageUrl:probe.imageUrl,licenseUrl:'https://unsplash.com/license',approvedForReuse:true,isActualVenue:false};
+const base={venueId:'r11',sourceType:'stock',imageUrl:probe.imageUrl,licenseUrl:'https://unsplash.com/license',approvedForReuse:true,isActualVenue:false};
 assert(ctx.registerVenueImage({},base,ids).ok,'Valid stock registration accepted');
-assert(!ctx.registerVenueImage({r02:{}},base,ids).ok,'Existing image is not overwritten');
+assert(!ctx.registerVenueImage({r11:{}},base,ids).ok,'Existing image is not overwritten');
 assert(!ctx.registerVenueImage({},Object.assign({},base,{venueId:licensedId}),ids).ok,'Approved photo is not overwritten');
 assert(!ctx.registerVenueImage({},Object.assign({},base,{isActualVenue:true}),ids).ok,'Stock cannot claim to be the venue');
 assert(!ctx.registerVenueImage({},Object.assign({},base,{approvedForReuse:false}),ids).ok,'Unconfirmed rights refused');

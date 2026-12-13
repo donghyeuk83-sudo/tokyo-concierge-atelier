@@ -79,14 +79,14 @@ async function auditCardImages(page,label){
  }
  assert.equal(totals.cards,209,label+': all 209 venues rendered (131 original + 78 added: 10 on 2026-10-22, 68 on 2026-10-25)');
  assert.equal(totals.licensed,88,label+': 88 approved photos rendered (89 registered; Shibuya Loft exterior withdrawn 2026-10-27)');
- // Stock tier: Sushi Takeuchi shows its own labelled reference photo in all three languages; turning
+ // Stock tier: Yoroniku shows its own labelled reference photo in all three languages; turning
  // off its owner approval (no file/content verification) withdraws it again to the SVG.
  await page.locator('#tabs [data-cat="restaurant"]').click();
  for(const lang of ['ko','ja','en']){
   await page.locator('#language').selectOption(lang);
-  await page.evaluate(()=>{document.querySelector('#query').value='Sushi Takeuchi';render()});
-  await page.waitForFunction(()=>!!document.querySelector('#cards .card:has([data-detail="r02"]) .stock-art'));
-  const stock=await page.locator('#cards .card:has([data-detail="r02"])').evaluate(async card=>{
+  await page.evaluate(()=>{document.querySelector('#query').value='Yoroniku';render()});
+  await page.waitForFunction(()=>!!document.querySelector('#cards .card:has([data-detail="r11"]) .stock-art'));
+  const stock=await page.locator('#cards .card:has([data-detail="r11"])').evaluate(async card=>{
    const art=card.querySelector('.stock-art'),img=art.querySelector('img');
    img.loading='eager';
    if(!img.complete)await new Promise(r=>{img.addEventListener('load',r,{once:true});img.addEventListener('error',r,{once:true});setTimeout(r,8000)});
@@ -101,12 +101,12 @@ async function auditCardImages(page,label){
   assert.equal(stock.links,2,label+': stock credit links to photo page and license '+lang);
   assert(!stock.claimsReal&&!stock.wrong,label+': stock card never claims the venue or shows wrong area text '+lang);
  }
- const withdrawn=await page.evaluate(()=>{const s=STOCK_IMAGE_LIBRARY[VENUE_STOCK_IMAGES.r02],keep=s.ownerApproved;s.ownerApproved='';render();
-  const art=document.querySelector('#cards .card:has([data-detail="r02"]) .card-art');const out={source:art.dataset.imageSource,imgs:art.querySelectorAll('img').length};
+ const withdrawn=await page.evaluate(()=>{const s=STOCK_IMAGE_LIBRARY[VENUE_STOCK_IMAGES.r11],keep=s.ownerApproved;s.ownerApproved='';render();
+  const art=document.querySelector('#cards .card:has([data-detail="r11"]) .card-art');const out={source:art.dataset.imageSource,imgs:art.querySelectorAll('img').length};
   s.ownerApproved=keep;document.querySelector('#query').value='';render();return out});
  assert.deepEqual(withdrawn,{source:'svg',imgs:0},label+': unapproved stock is withdrawn to SVG');
  await page.locator('#language').selectOption('en');
- assert.equal(await page.evaluate(()=>venueImageRecord(DATA.find(r=>r.id==='r02')).sourceType),'stock',label+': approval restored');
+ assert.equal(await page.evaluate(()=>venueImageRecord(DATA.find(r=>r.id==="r11")).sourceType),'stock',label+': approval restored');
  // Manual photo tier: a staff-added photo for LOG ROAD DAIKANYAMA (s20, SVG today) is served from
  // this repository, outranks stock/AI/SVG, decodes, and carries its label and credit in EN/JA/KO.
  await page.route('**/assets/manual-photos/s20.webp',route=>route.fulfill({body:fs.readFileSync('assets/photos/kagurazaka.webp'),contentType:'image/webp'}));
